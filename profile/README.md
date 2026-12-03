@@ -91,6 +91,9 @@ Grothendieckian Programme
 | [gai-mua-spec](https://github.com/gai-mua/gai-mua-spec) | the engineering specification, version 1.0.0 (1,724 pages) | CC BY-NC 4.0 |
 | [gai-mua-math-paper](https://github.com/gai-mua/gai-mua-math-paper) | the paper of the engine | CC BY 4.0 |
 | [alien-hodge-motives](https://github.com/gai-mua/alien-hodge-motives) | Alien Hodge Motives and the Standard Conjectures | CC BY 4.0 |
+| [alien-hodge-motives-ii](https://github.com/gai-mua/alien-hodge-motives-ii) | Alien Hodge Motives II: Unitarity, Temperedness and the Hodge-Type Standard Conjecture | CC BY 4.0 |
+| [alien-hodge-motives-iii](https://github.com/gai-mua/alien-hodge-motives-iii) | Alien Hodge Motives III: Motivic Unification | CC BY 4.0 |
+| [alien-hodge-motives-iv](https://github.com/gai-mua/alien-hodge-motives-iv) | Alien Hodge Motives IV: Spectral Transfer and the Hodge Standard Conjecture in Positive Characteristic | CC BY 4.0 |
 
 ## The laboratory
 
