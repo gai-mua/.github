@@ -94,6 +94,7 @@ Grothendieckian Programme
 | [alien-hodge-motives-ii](https://github.com/gai-mua/alien-hodge-motives-ii) | Alien Hodge Motives II: Unitarity, Temperedness and the Hodge-Type Standard Conjecture | CC BY 4.0 |
 | [alien-hodge-motives-iii](https://github.com/gai-mua/alien-hodge-motives-iii) | Alien Hodge Motives III: Motivic Unification | CC BY 4.0 |
 | [alien-hodge-motives-iv](https://github.com/gai-mua/alien-hodge-motives-iv) | Alien Hodge Motives IV: Spectral Transfer and the Hodge Standard Conjecture in Positive Characteristic | CC BY 4.0 |
+| [alien-hodge-motives-v](https://github.com/gai-mua/alien-hodge-motives-v) | Alien Hodge Motives V: The Lefschetz Tide | CC BY 4.0 |
 
 ## The laboratory
 
