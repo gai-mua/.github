@@ -80,7 +80,7 @@ Grothendieckian Programme
         ├── GAI-MUA Math 1.0 (Topos-MoE) — the engine
         └── papers
             ├── Alien Hodge Motives and Grothendieck's Standard Conjectures
-            └── AHM II · AHM III · AHM IV
+            └── AHM II · AHM III · AHM IV · AHM V
 ```
 
 ## Repositories
